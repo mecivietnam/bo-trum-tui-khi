@@ -23,7 +23,7 @@ Một trong những ưu điểm của bộ trùm túi khí là trọng lượng 
 Ngoài khả năng hạn chế va đập, bộ trùm túi khí còn hỗ trợ doanh nghiệp kiểm soát tốt hơn quy trình đóng gói. Nhân sự có thể dễ dàng kiểm tra sản phẩm đã được bao bọc đúng vị trí hay chưa, lớp bảo vệ có bị xê dịch hay không và hàng hóa đã sẵn sàng cho bước vận chuyển tiếp theo chưa.
 
 MECI thường chia sẻ thêm các nội dung liên quan đến giải pháp hỗ trợ vận hành nhà xưởng tại:
-https://substack.com/@mecivietnam
+https://www.tumblr.com/blog/mecivn
 
 ## Luu y khi lua chon va su dung bo trum tui khi
 
