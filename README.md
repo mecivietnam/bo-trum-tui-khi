@@ -6,7 +6,7 @@ Trong quá trình lưu kho, đóng gói và vận chuyển, hàng hóa không ch
 Bộ trùm túi khí hoạt động như một lớp đệm bảo vệ bao quanh sản phẩm. Khi hàng hóa bị rung lắc, va chạm hoặc chịu tác động trong quá trình nâng hạ, lớp túi khí giúp phân tán lực, giảm tiếp xúc trực tiếp giữa sản phẩm và bề mặt cứng xung quanh. Nhờ đó, doanh nghiệp có thể hạn chế rủi ro hư hỏng trong quá trình vận hành.
 
 Tham khảo thêm hình ảnh và nội dung giải pháp nhà xưởng tại:
-https://www.pinterest.com/meciviet/
+https://www.mymeetbook.com/mecivietnam
 
 ## Bo trum tui khi phu hop voi nhung truong hop nao?
 
@@ -23,7 +23,7 @@ Một trong những ưu điểm của bộ trùm túi khí là trọng lượng 
 Ngoài khả năng hạn chế va đập, bộ trùm túi khí còn hỗ trợ doanh nghiệp kiểm soát tốt hơn quy trình đóng gói. Nhân sự có thể dễ dàng kiểm tra sản phẩm đã được bao bọc đúng vị trí hay chưa, lớp bảo vệ có bị xê dịch hay không và hàng hóa đã sẵn sàng cho bước vận chuyển tiếp theo chưa.
 
 MECI thường chia sẻ thêm các nội dung liên quan đến giải pháp hỗ trợ vận hành nhà xưởng tại:
-https://www.tumblr.com/blog/mecivn
+https://friendica.world/profile/mecivietnam/
 
 ## Luu y khi lua chon va su dung bo trum tui khi
 
